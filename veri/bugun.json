@@ -1,17 +1,17 @@
 {
- "tarih": "2026-11-29",
- "uretim": "2026-11-30T17:20:01.620Z",
+ "tarih": "2026-12-01",
+ "uretim": "2026-12-02T00:12:24.590Z",
  "model": "muse-spark-1.3-contributor",
  "olgular": [
   {
    "konu": "deprem",
-   "tr": "29 Kasım: Türkiye ve yakınında 77 deprem kaydedildi; hiçbiri 3 ve üzerinde değil, en büyüğü 2,7.",
-   "en": "29 November: 77 earthquakes were recorded in and around Turkey; none reached magnitude 3, the largest 2.7."
+   "tr": "1 Aralık: Türkiye ve yakınında 79 deprem kaydedildi; hiçbiri 3 ve üzerinde değil, en büyüğü 2,7.",
+   "en": "1 December: 79 earthquakes were recorded in and around Turkey; none reached magnitude 3, the largest 2.7."
   },
   {
    "konu": "hava",
-   "tr": "29 Kasım: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,4 sigaraya denkti.",
-   "en": "29 November: breathing Istanbul's air for a day was roughly equal to 0.4 cigarettes in fine particles (PM2.5)."
+   "tr": "30 Kasım: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,4 sigaraya denkti.",
+   "en": "30 November: breathing Istanbul's air for a day was roughly equal to 0.4 cigarettes in fine particles (PM2.5)."
   },
   {
    "konu": "baraj",
@@ -25,17 +25,17 @@
   },
   {
    "konu": "vikipedi",
-   "tr": "29 Kasım: Türkçe Vikipedi'de birdenbire en çok \"Cengiz Topel\" okundu: 23.411 kez, olağan gününün yaklaşık 209 katı.",
-   "en": "29 November: the article that suddenly drew the most readers on Turkish Wikipedia was \"Cengiz Topel\": 23,411 views, about 209 times its usual day."
+   "tr": "30 Kasım: Türkçe Vikipedi'de birdenbire en çok \"Cengiz Topel\" okundu: 14.120 kez, olağan gününün yaklaşık 126 katı.",
+   "en": "30 November: the article that suddenly drew the most readers on Turkish Wikipedia was \"Cengiz Topel\": 14,120 views, about 126 times its usual day."
   }
  ],
  "tr": {
-  "metin": "29 Kasım: Türkiye ve yakınında 77 deprem kaydedildi; hiçbiri 3 ve üzerinde değil, en büyüğü 2,7. 29 Kasım: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,4 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %91'i (alan, hacim değil). 27 Kasım: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,6 °C daha sıcak; 41 noktanın 41 tanesi normalden sıcak. 29 Kasım: Türkçe Vikipedi'de birdenbire en çok \"Cengiz Topel\" okundu: 23.411 kez, olağan gününün yaklaşık 209 katı.",
+  "metin": "1 Aralık: Türkiye ve yakınında 79 deprem kaydedildi; hiçbiri 3 ve üzerinde değil, en büyüğü 2,7. 30 Kasım: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,4 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %91'i (alan, hacim değil). 27 Kasım: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,6 °C daha sıcak; 41 noktanın 41 tanesi normalden sıcak. 30 Kasım: Türkçe Vikipedi'de birdenbire en çok \"Cengiz Topel\" okundu: 14.120 kez, olağan gününün yaklaşık 126 katı.",
   "kaynak": "sablon",
   "neden": "doğrulanamadı: 3"
  },
  "en": {
-  "metin": "29 November: 77 earthquakes were recorded in and around Turkey; none reached magnitude 3, the largest 2.7. 29 November: breathing Istanbul's air for a day was roughly equal to 0.4 cigarettes in fine particles (PM2.5). The water-covered area of Istanbul's 10 reservoirs is 91% of their fullest, measured by satellite (area, not volume). 27 November: sea water along Turkey's coasts was 0.6 °C warmer than the 1991–2020 average; 41 of 41 points were warmer than normal. 29 November: the article that suddenly drew the most readers on Turkish Wikipedia was \"Cengiz Topel\": 23,411 views, about 209 times its usual day.",
+  "metin": "1 December: 79 earthquakes were recorded in and around Turkey; none reached magnitude 3, the largest 2.7. 30 November: breathing Istanbul's air for a day was roughly equal to 0.4 cigarettes in fine particles (PM2.5). The water-covered area of Istanbul's 10 reservoirs is 91% of their fullest, measured by satellite (area, not volume). 27 November: sea water along Turkey's coasts was 0.6 °C warmer than the 1991–2020 average; 41 of 41 points were warmer than normal. 30 November: the article that suddenly drew the most readers on Turkish Wikipedia was \"Cengiz Topel\": 14,120 views, about 126 times its usual day.",
   "kaynak": "sablon",
   "neden": "doğrulanamadı: 3"
  }
