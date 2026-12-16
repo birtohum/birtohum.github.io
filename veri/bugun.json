@@ -1,12 +1,12 @@
 {
- "tarih": "2026-12-14",
- "uretim": "2026-12-14T23:12:47.412Z",
+ "tarih": "2026-12-15",
+ "uretim": "2026-12-16T01:28:19.626Z",
  "model": "muse-spark-1.3-contributor",
  "olgular": [
   {
    "konu": "deprem",
-   "tr": "14 Aralık: Türkiye ve yakınında 57 deprem kaydedildi; hiçbiri 3 ve üzerinde değil, en büyüğü 2,5.",
-   "en": "14 December: 57 earthquakes were recorded in and around Turkey; none reached magnitude 3, the largest 2.5."
+   "tr": "15 Aralık: Türkiye ve yakınında 44 deprem kaydedildi; hiçbiri 3 ve üzerinde değil, en büyüğü 2,3.",
+   "en": "15 December: 44 earthquakes were recorded in and around Turkey; none reached magnitude 3, the largest 2.3."
   },
   {
    "konu": "hava",
@@ -20,44 +20,44 @@
   },
   {
    "konu": "deniz",
-   "tr": "10 Aralık: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,5 °C daha sıcak; 41 noktanın 36 tanesi normalden sıcak.",
-   "en": "10 December: sea water along Turkey's coasts was 0.5 °C warmer than the 1991–2020 average; 36 of 41 points were warmer than normal."
+   "tr": "13 Aralık: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,3 °C daha sıcak; 41 noktanın 30 tanesi normalden sıcak.",
+   "en": "13 December: sea water along Turkey's coasts was 0.3 °C warmer than the 1991–2020 average; 30 of 41 points were warmer than normal."
   },
   {
    "konu": "vikipedi",
-   "tr": "13 Aralık: Türkçe Vikipedi'de birdenbire en çok \"Erdal Eren\" okundu: 13.607 kez, olağan gününün yaklaşık 87 katı.",
-   "en": "13 December: the article that suddenly drew the most readers on Turkish Wikipedia was \"Erdal Eren\": 13,607 views, about 87 times its usual day."
+   "tr": "14 Aralık: Türkçe Vikipedi'de birdenbire en çok \"Abdullah Kiğılı\" okundu: 50.083 kez, olağan gününün yaklaşık 626 katı.",
+   "en": "14 December: the article that suddenly drew the most readers on Turkish Wikipedia was \"Abdullah Kiğılı\": 50,083 views, about 626 times its usual day."
   }
  ],
  "kullanim_tr": {
-  "completion_tokens": 1991,
+  "completion_tokens": 2198,
   "prompt_tokens": 309,
-  "total_tokens": 2300,
+  "total_tokens": 2507,
   "completion_tokens_details": {
-   "reasoning_tokens": 1790
+   "reasoning_tokens": 1994
   },
   "prompt_tokens_details": {
    "cached_tokens": 0
   }
  },
  "tr": {
-  "metin": "14 Aralık'ta Türkiye ve yakınında 57 deprem kaydedildi, hiçbiri 3 ve üzerinde değil, en büyüğü 2,5 oldu. 3 Aralık'ta İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,5 sigaraya denkti, İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %92'i olarak ölçüldü. 10 Aralık'ta Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,5 °C daha sıcak ölçüldü, 41 noktanın 36 tanesi normalden sıcaktı. 13 Aralık'ta Türkçe Vikipedi'de en çok \"Erdal Eren\" okundu, 13.607 kez ile olağan gününün yaklaşık 87 katına ulaşıldı.",
+  "metin": "15 Aralık'ta Türkiye ve yakınında 44 deprem kaydedildi, hiçbiri 3 ve üzerinde değildi, en büyüğü 2,3 oldu. 3 Aralık'ta İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,5 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %92'i olarak ölçüldü ve 13 Aralık'ta Türkiye kıyılarında deniz suyu 1991–2020 ortalamasına göre 0,3 °C daha sıcaktı, 41 noktanın 30 tanesi normalden sıcaktı. 14 Aralık'ta Türkçe Vikipedi'de birdenbire en çok \"Abdullah Kiğılı\" okundu, 50.083 kez ile olağan gününün yaklaşık 626 katına ulaştı.",
   "kaynak": "model",
   "neden": null
  },
  "kullanim_en": {
-  "completion_tokens": 5840,
+  "completion_tokens": 3319,
   "prompt_tokens": 257,
-  "total_tokens": 6097,
+  "total_tokens": 3576,
   "completion_tokens_details": {
-   "reasoning_tokens": 5683
+   "reasoning_tokens": 3159
   },
   "prompt_tokens_details": {
    "cached_tokens": 0
   }
  },
  "en": {
-  "metin": "On 14 December, 57 earthquakes recorded in and around Turkey, none reached magnitude 3, largest 2.5. On 3 December, breathing Istanbul's air for a day was roughly 0.5 cigarettes in fine particles (PM2.5). The water-covered area of Istanbul's 10 reservoirs is 92% of fullest, satellite area not volume, on 10 December sea water along Turkey's coasts was 0.5 °C warmer than the 1991–2020 average, 36 of 41 points warmer than normal. On 13 December, \"Erdal Eren\" drew most readers on Turkish Wikipedia with 13,607 views, about 87 times usual day.",
+  "metin": "On 15 December, 44 earthquakes recorded in and around Turkey, none reaching magnitude 3, largest 2.3. On 3 December, breathing Istanbul's air for a day was roughly equal to 0.5 cigarettes in fine particles (PM2.5), while the water-covered area of Istanbul's 10 reservoirs is 92% of their fullest, measured by satellite (area, not volume). On 13 December, sea water along Turkey's coasts was 0.3 °C warmer than the 1991–2020 average, 30 of 41 warmer than normal. On 14 December, \"Abdullah Kiğılı\" drew 50,083 views, about 626 times its usual day.",
   "kaynak": "model",
   "neden": null
  }
