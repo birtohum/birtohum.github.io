@@ -1,5 +1,18 @@
 [
  {
+  "tarih": "2026-12-16",
+  "tr": {
+   "metin": "16 Aralık: Türkiye ve yakınında 100 deprem kaydedildi; 4 tanesi 3 ve üzeri, en büyüğü 4,7. 3 Aralık: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,5 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %92'i (alan, hacim değil). 15 Aralık: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,3 °C daha sıcak; 41 noktanın 28 tanesi normalden sıcak. 16 Aralık: Türkçe Vikipedi'de birdenbire en çok \"G20\" okundu: 8.975 kez, olağan gününün yaklaşık 85 katı.",
+   "kaynak": "sablon",
+   "neden": "model 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"The requested model was not found. It may not exist, or this API key may not have access to it. Check the model name; GET /v1/models lists the models this"
+  },
+  "en": {
+   "metin": "16 December: 100 earthquakes were recorded in and around Turkey; 4 of magnitude 3 or more, the largest 4.7. 3 December: breathing Istanbul's air for a day was roughly equal to 0.5 cigarettes in fine particles (PM2.5). The water-covered area of Istanbul's 10 reservoirs is 92% of their fullest, measured by satellite (area, not volume). 15 December: sea water along Turkey's coasts was 0.3 °C warmer than the 1991–2020 average; 28 of 41 points were warmer than normal. 16 December: the article that suddenly drew the most readers on Turkish Wikipedia was \"G20\": 8,975 views, about 85 times its usual day.",
+   "kaynak": "sablon",
+   "neden": "model 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"The requested model was not found. It may not exist, or this API key may not have access to it. Check the model name; GET /v1/models lists the models this"
+  }
+ },
+ {
   "tarih": "2026-12-15",
   "tr": {
    "metin": "15 Aralık: Türkiye ve yakınında 76 deprem kaydedildi; 1 tanesi 3 ve üzeri, en büyüğü 3,3. 3 Aralık: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,5 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %92'i (alan, hacim değil). 13 Aralık: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,3 °C daha sıcak; 41 noktanın 30 tanesi normalden sıcak. 15 Aralık: Türkçe Vikipedi'de birdenbire en çok \"G20\" okundu: 17.032 kez, olağan gününün yaklaşık 167 katı.",
