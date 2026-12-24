@@ -1,12 +1,12 @@
 {
- "tarih": "2026-12-22",
- "uretim": "2026-12-23T12:37:10.979Z",
+ "tarih": "2026-12-23",
+ "uretim": "2026-12-24T12:44:20.898Z",
  "model": "muse-spark-1.3-contributor",
  "olgular": [
   {
    "konu": "deprem",
-   "tr": "22 Aralık: Türkiye ve yakınında 167 deprem kaydedildi; 4 tanesi 3 ve üzeri, en büyüğü 3,3.",
-   "en": "22 December: 167 earthquakes were recorded in and around Turkey; 4 of magnitude 3 or more, the largest 3.3."
+   "tr": "23 Aralık: Türkiye ve yakınında 146 deprem kaydedildi; 3 tanesi 3 ve üzeri, en büyüğü 3,2.",
+   "en": "23 December: 146 earthquakes were recorded in and around Turkey; 3 of magnitude 3 or more, the largest 3.2."
   },
   {
    "konu": "hava",
@@ -25,17 +25,17 @@
   },
   {
    "konu": "vikipedi",
-   "tr": "22 Aralık: Türkçe Vikipedi'de birdenbire en çok \"Has Murad Paşa\" okundu: 9.066 kez, olağan gününün yaklaşık 28 katı.",
-   "en": "22 December: the article that suddenly drew the most readers on Turkish Wikipedia was \"Has Murad Paşa\": 9,066 views, about 28 times its usual day."
+   "tr": "23 Aralık: Türkçe Vikipedi'de birdenbire en çok \"Clint Eastwood\" okundu: 19.138 kez, olağan gününün yaklaşık 169 katı.",
+   "en": "23 December: the article that suddenly drew the most readers on Turkish Wikipedia was \"Clint Eastwood\": 19,138 views, about 169 times its usual day."
   }
  ],
  "tr": {
-  "metin": "22 Aralık: Türkiye ve yakınında 167 deprem kaydedildi; 4 tanesi 3 ve üzeri, en büyüğü 3,3. 3 Aralık: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,5 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %94'i (alan, hacim değil). 20 Aralık: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,8 °C daha sıcak; 41 noktanın 38 tanesi normalden sıcak. 22 Aralık: Türkçe Vikipedi'de birdenbire en çok \"Has Murad Paşa\" okundu: 9.066 kez, olağan gününün yaklaşık 28 katı.",
+  "metin": "23 Aralık: Türkiye ve yakınında 146 deprem kaydedildi; 3 tanesi 3 ve üzeri, en büyüğü 3,2. 3 Aralık: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,5 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %94'i (alan, hacim değil). 20 Aralık: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,8 °C daha sıcak; 41 noktanın 38 tanesi normalden sıcak. 23 Aralık: Türkçe Vikipedi'de birdenbire en çok \"Clint Eastwood\" okundu: 19.138 kez, olağan gününün yaklaşık 169 katı.",
   "kaynak": "sablon",
   "neden": "model 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"The requested model was not found. It may not exist, or this API key may not have access to it. Check the model name; GET /v1/models lists the models this"
  },
  "en": {
-  "metin": "22 December: 167 earthquakes were recorded in and around Turkey; 4 of magnitude 3 or more, the largest 3.3. 3 December: breathing Istanbul's air for a day was roughly equal to 0.5 cigarettes in fine particles (PM2.5). The water-covered area of Istanbul's 10 reservoirs is 94% of their fullest, measured by satellite (area, not volume). 20 December: sea water along Turkey's coasts was 0.8 °C warmer than the 1991–2020 average; 38 of 41 points were warmer than normal. 22 December: the article that suddenly drew the most readers on Turkish Wikipedia was \"Has Murad Paşa\": 9,066 views, about 28 times its usual day.",
+  "metin": "23 December: 146 earthquakes were recorded in and around Turkey; 3 of magnitude 3 or more, the largest 3.2. 3 December: breathing Istanbul's air for a day was roughly equal to 0.5 cigarettes in fine particles (PM2.5). The water-covered area of Istanbul's 10 reservoirs is 94% of their fullest, measured by satellite (area, not volume). 20 December: sea water along Turkey's coasts was 0.8 °C warmer than the 1991–2020 average; 38 of 41 points were warmer than normal. 23 December: the article that suddenly drew the most readers on Turkish Wikipedia was \"Clint Eastwood\": 19,138 views, about 169 times its usual day.",
   "kaynak": "sablon",
   "neden": "model 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"The requested model was not found. It may not exist, or this API key may not have access to it. Check the model name; GET /v1/models lists the models this"
  }
