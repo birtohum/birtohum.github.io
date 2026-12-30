@@ -1,5 +1,18 @@
 [
  {
+  "tarih": "2026-12-29",
+  "tr": {
+   "metin": "29 Aralık: Türkiye ve yakınında 97 deprem kaydedildi; 2 tanesi 3 ve üzeri, en büyüğü 3,8. 3 Aralık: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,5 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %94'i (alan, hacim değil). 20 Aralık: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,8 °C daha sıcak; 41 noktanın 38 tanesi normalden sıcak. 29 Aralık: Türkçe Vikipedi'de birdenbire en çok \"Cem Sultan\" okundu: 18.946 kez, olağan gününün yaklaşık 39 katı.",
+   "kaynak": "sablon",
+   "neden": "model 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"The requested model was not found. It may not exist, or this API key may not have access to it. Check the model name; GET /v1/models lists the models this"
+  },
+  "en": {
+   "metin": "29 December: 97 earthquakes were recorded in and around Turkey; 2 of magnitude 3 or more, the largest 3.8. 3 December: breathing Istanbul's air for a day was roughly equal to 0.5 cigarettes in fine particles (PM2.5). The water-covered area of Istanbul's 10 reservoirs is 94% of their fullest, measured by satellite (area, not volume). 20 December: sea water along Turkey's coasts was 0.8 °C warmer than the 1991–2020 average; 38 of 41 points were warmer than normal. 29 December: the article that suddenly drew the most readers on Turkish Wikipedia was \"Cem Sultan\": 18,946 views, about 39 times its usual day.",
+   "kaynak": "sablon",
+   "neden": "model 404: {\"error\":{\"code\":\"model_not_found\",\"message\":\"The requested model was not found. It may not exist, or this API key may not have access to it. Check the model name; GET /v1/models lists the models this"
+  }
+ },
+ {
   "tarih": "2026-12-28",
   "tr": {
    "metin": "28 Aralık: Türkiye ve yakınında 78 deprem kaydedildi; 2 tanesi 3 ve üzeri, en büyüğü 4,4. 3 Aralık: İstanbul'da bir gün boyunca hava solumak, ince toz (PM2,5) bakımından yaklaşık 0,5 sigaraya denkti. İstanbul'un 10 barajında su kaplı alan, uydudan ölçülen en dolu hâlinin %94'i (alan, hacim değil). 20 Aralık: Türkiye kıyılarında deniz suyu, 1991–2020 ortalamasına göre 0,8 °C daha sıcak; 41 noktanın 38 tanesi normalden sıcak. 28 Aralık: Türkçe Vikipedi'de birdenbire en çok \"Küba\" okundu: 17.596 kez, olağan gününün yaklaşık 109 katı.",
